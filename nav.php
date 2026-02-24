@@ -7,12 +7,12 @@
 
     <div class="ms-auto">
       <ul class="navbar-nav flex-row gap-3">
-        <li class="nav-item"><a class="nav-link" href="/assessment_beginner/index.php">Dashboard</a></li>
-        <li class="nav-item"><a class="nav-link" href="/assessment_beginner/pages/clients_list.php">Clients</a></li>
-        <li class="nav-item"><a class="nav-link" href="/assessment_beginner/pages/services_list.php">Services</a></li>
-        <li class="nav-item"><a class="nav-link" href="/assessment_beginner/pages/bookings_list.php">Bookings</a></li>
-        <li class="nav-item"><a class="nav-link" href="/assessment_beginner/pages/tools_list_assign.php">Tools</a></li>
-        <li class="nav-item"><a class="nav-link" href="/assessment_beginner/pages/payments_list.php">Payments</a></li>
+        <li class="nav-item"><a class="nav-link" href="/Assessment_enola/index.php">Dashboard</a></li>
+        <li class="nav-item"><a class="nav-link" href="/Assessment_enola/pages/clients_list.php">Clients</a></li>
+        <li class="nav-item"><a class="nav-link" href="/Assessment_enola/pages/services_list.php">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="/Assessment_enola/pages/bookings_list.php">Bookings</a></li>
+        <li class="nav-item"><a class="nav-link" href="/Assessment_enola/pages/tools_list_assign.php">Tools</a></li>
+        <li class="nav-item"><a class="nav-link" href="/Assessment_enola/pages/payments_list.php">Payments</a></li>
       </ul>
     </div>
   </div>

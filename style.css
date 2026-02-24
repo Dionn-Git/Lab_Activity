@@ -5,3 +5,27 @@
   box-shadow: 0 8px 18px rgba(0,0,0,0.2);
   min-height: 160px;
 }
+
+body {
+      background: #020024;
+      background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,121,65,1) 51%, rgba(0,147,176,1) 100%);
+      min-height: 100vh;
+    }
+
+.table thead th {
+      background: rgba(0,0,0,0.35);
+      color: #fff;
+      border: none;
+    }
+
+.table tbody tr {
+      background: rgba(255,255,255,0.85);
+    }
+
+.table tbody tr:hover {
+      background: rgba(255,255,255,0.95);
+    }
+
+ .form-label {
+      color: #000000;
+    }

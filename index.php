@@ -17,7 +17,7 @@ $revenue = $revRow['s'];
   <title>Dashboard</title>
   
 </head>
-<body class="bg-dark">
+<body>
 
 <?php include "nav.php"; ?>
 
@@ -31,7 +31,7 @@ $revenue = $revRow['s'];
       <div class="row g-4 justify-content-center align-items-stretch">
         <div class="col-12 col-lg-4">
           <div class="d-flex flex-column gap-4">
-            <div class="card stat-card bg-white">
+            <div class="card stat-card ">
               <div class="card-body d-flex flex-column justify-content-between">
                 <h1 class="text-end fw-bold display-5">
                   <?php echo $clients; ?>
@@ -39,7 +39,7 @@ $revenue = $revRow['s'];
                 <h6 class="text-muted">Total Clients</h6>
               </div>
             </div>
-            <div class="card stat-card bg-white">
+            <div class="card stat-card ">
               <div class="card-body d-flex flex-column justify-content-between">
                 <h1 class="text-end fw-bold display-5">
                   <?php echo $bookings; ?>
@@ -51,7 +51,7 @@ $revenue = $revRow['s'];
           </div>
         </div>
         <div class="col-12 col-lg-4">
-          <div class="card stat-card bg-white h-100">
+          <div class="card stat-card h-100">
             <div class="card-body d-flex flex-column justify-content-between">
               <h1 class="text-end fw-bold display-4">
                 ₱<?php echo number_format($revenue,2); ?>
@@ -61,7 +61,7 @@ $revenue = $revRow['s'];
           </div>
         </div>
         <div class="col-12 col-lg-4">
-          <div class="card stat-card bg-white h-100">
+          <div class="card stat-card h-100">
             <div class="card-body d-flex flex-column justify-content-between">
               <h1 class="text-end fw-bold display-4">
                 <?php echo $services; ?>
@@ -76,10 +76,10 @@ $revenue = $revRow['s'];
     </div>
   </div>
   <div class="text-center mt-4">
-    <a href="/assessment_beginner/pages/clients_add.php" class="btn btn-primary me-2">
+    <a href="/assessment_enola/pages/clients_add.php" class="btn btn-primary me-2">
       Add Client
     </a>
-    <a href="/assessment_beginner/pages/bookings_create.php" class="btn btn-success">
+    <a href="/assessment_enola/pages/bookings_create.php" class="btn btn-success">
       Create Booking
     </a>
   </div>
