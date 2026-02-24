@@ -1,0 +1,21 @@
+.dsh {
+    color: red;
+}
+
+body {
+    background: #020024;
+    background: linear-gradient(90deg,rgba(2, 0, 36, 1) 0%, rgba(9, 121, 65, 1) 45%, rgba(0, 147, 176, 1) 100%);
+   
+}
+
+.hello {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    display: flex;
+}
+.cardss {
+    display: inline;
+    gap: 20px;
+}
