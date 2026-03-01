@@ -1,4 +1,11 @@
 <?php
+session_start();
+ 
+// If not logged in, redirect to login
+if (!isset($_SESSION['username'])) {
+    header("Location: login.php");
+    exit();
+}
 include "db.php";
  
 $clients = mysqli_fetch_assoc(mysqli_query($conn, "SELECT COUNT(*) AS c FROM clients"))['c'];
@@ -24,6 +31,7 @@ $revenue = $revRow['s'];
 <div class="container py-4">
 
   <h2 class="text-white fw-bold mb-4">Dashboard</h2>
+  <h2 class="text-white mb-6 h4">Welcome, <?php echo $_SESSION['username']; ?>!</h2>
   <div class="card border-0 shadow-lg mx-auto"
        style="max-width: 1100px; background: rgba(70,70,70,0.6); backdrop-filter: blur(6px); border-radius: 18px;">
 

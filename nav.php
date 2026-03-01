@@ -15,5 +15,11 @@
         <li class="nav-item"><a class="nav-link" href="/Assessment_enola/pages/payments_list.php">Payments</a></li>
       </ul>
     </div>
+    <div class="ms-auto d-flex align-items-center gap-2">
+  <a href="/assessment_enola/logout.php" class="btn btn-danger btn-sm">
+    Logout
+  </a>
+
+</div>
   </div>
 </nav>
